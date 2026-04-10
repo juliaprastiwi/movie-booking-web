@@ -1,0 +1,138 @@
+:root {
+  --hitam-layar: #0f0f0f;
+  --hitam-kartu: #1a1a1a;
+  --merah-utama: #b20710;
+  --merah-hover: #e50914;
+  --putih: #ffffff;
+  --abu-abu: #b3b3b3;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: var(--hitam-layar);
+  color: var(--putih);
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+}
+
+form {
+  background-color: var(--hitam-kartu);
+  padding: 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+  text-align: center;
+  color: var(--merah-utama);
+  margin-bottom: 25px;
+  text-transform: uppercase;
+  font-size: 1.5rem;
+}
+
+.input-row {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+  margin: 15px 0px;
+}
+
+.input-box {
+  flex: 1;
+  font-size: 14px;
+  
+}
+
+.input-box label {
+  display: block;
+  font-weight: 500;
+  color: var(--abu-abu);
+}
+
+.radio-row {
+  display: flex;
+  gap: 160px;
+}
+
+.radio-row label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 8px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #252525;
+  border: 1px solid #333;
+  border-radius: 6px;
+  color: white;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: var(--merah-utama);
+}
+
+.input-box input[type="radio"] {
+  margin: 0;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--merah-utama);
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button[type="submit"] {
+  background-color: var(--merah-utama);
+  color: white;
+  margin-top: 60px;
+}
+
+button[type="submit"]:hover {
+  background-color: var(--merah-hover);
+}
+
+button[type="reset"] {
+  background-color: transparent;
+  color: var(--abu-abu);
+  text-decoration: underline;
+}
+
+button[type="reset"]:hover {
+  color: white;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--putih);
+  -webkit-box-shadow: 0 0 0px 1000px #252525 inset;
+  transition: background-color 5000s ease-in-out 0s;
+}
+

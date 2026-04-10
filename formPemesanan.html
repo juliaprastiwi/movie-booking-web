@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Pemesanan</title>
+
+    <!-- gugel font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- css -->
+    <link rel="stylesheet" href="formPemesanan.css" />
+  </head>
+  <body>
+    <h1>Form Pemesanan</h1>
+    <form action="berhasil.html">
+      <div class="input-row">
+        <div class="input-box">
+          <input type="text" placeholder="Nama: " required />
+        </div>
+
+        <div class="input-box">
+          <input type="text" placeholder="Email: " required />
+        </div>
+      </div>
+
+      <div class="input-box">
+        <label>Film yang ingin dipesan:</label>
+        <input type="radio" name="judulFilm" value="Goat" />Goat <br />
+        <input type="radio" name="judulFilm" value="Sore" />Sore <br />
+        <input
+          type="radio"
+          name="judulFilm"
+          value="Five Nights at Freddy's 2"
+        />Five Nights at Freddy's 2 <br />
+        <input type="radio" name="judulFilm" value="Jumbo" />Jumbo <br />
+        <input type="radio" name="judulFilm" value="Rangga & Cinta" />Rangga &
+        Cinta <br />
+      </div>
+
+      <div class="input-row">
+        <div class="input-box">
+          <input type="number" placeholder="Jumlah tiket: " min="0" />
+        </div>
+
+        <div class="input-box">
+          <input type="text" placeholder="Pilih Kursi: " />
+        </div>
+      </div>
+
+      <div class="input-box">
+        <label>Metode pembayaran: </label>
+        <div class="radio-row">
+          <label><input type="radio" name="bayar" required />Cash</label>
+          <label><input type="radio" name="bayar" required />Qris</label>
+        </div>
+      </div>
+
+      <button type="submit">Pesan</button>
+      <button type="reset">Muat Ulang</button>
+    </form>
+  </body>
+</html>
